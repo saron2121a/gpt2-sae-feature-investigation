@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+reproduced/
+out_dev/
+results_dev.csv
+runlog_dev.json
+.DS_Store
+*.pyc

@@ -1,0 +1,16 @@
+category,prompt_id,label,prompt,activation,active,level
+active,tense-dev-when_clause-0-pos,pos,"When he arrived, the house",7.711767673492432,True,strong
+active,tense-dev-when_clause-0-neg,neg,"When he arrives, the house",6.52046012878418,True,strong
+active,tense-dev-when_clause-4-pos,pos,"When she returned, the town",6.45163631439209,True,strong
+weak_or_zero,tense-dev-that_clause-1-neg,neg,Maria sees that the road,0.0,False,inactive
+weak_or_zero,tense-dev-that_clause-2-neg,neg,John knows that the office,0.0,False,inactive
+weak_or_zero,tense-dev-when_clause-2-pos,pos,"When they spoke, the crowd",0.0,False,inactive
+"probe: past meaning, new wording",probe-0,,"Before you were born, the village",5.089527606964111,True,strong
+"probe: past meaning, new wording",probe-1,,"During the Roman Empire, the city",7.9656901359558105,True,strong
+"probe: past meaning, new wording",probe-2,,"In my grandfather's childhood, the village",4.671305179595947,True,strong
+"probe: time word, present tense",probe-3,,She often talks about yesterday. The,0.0,False,inactive
+probe: time word as a title,probe-4,,The song called Yesterday,0.0,False,inactive
+probe: time word as a word,probe-5,,"In English, the word yesterday",0.0,False,inactive
+"probe: time word, future meaning",probe-6,,"Next year, the",0.0,False,inactive
+"probe: past verb, no time word",probe-7,,The house she built,0.10331568121910095,True,weak
+probe: matched present verb,probe-8,,The house she builds,0.0,False,inactive

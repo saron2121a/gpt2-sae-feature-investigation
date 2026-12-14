@@ -1,0 +1,12 @@
+{
+  "model": "gpt2",
+  "sae_release": "gpt2-small-res-jb",
+  "sae_id": "blocks.8.hook_resid_pre",
+  "position_rule": "final prompt token",
+  "random_seeds": [0, 1, 2],
+  "bootstrap_seed": 0,
+  "noop_tolerance": 1e-4,
+  "features": {
+    "negation": {"latent": 20471, "strength": null, "target": " any", "contrast": " some"},
+"tense":    {"latent": 9873, "strength": null, "target": " was", "contrast": " is"}  }
+}

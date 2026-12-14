@@ -1,0 +1,7 @@
+torch>=2.6
+transformer-lens==3.9.0
+sae-lens==6.57.1
+transformers>=5.9,<6
+pandas
+matplotlib
+pytest

@@ -1,0 +1,15 @@
+category,prompt_id,label,prompt,activation,active,level
+active,tense-dev-that_clause-0-neg,neg,Tom notices that the shop,9.567239761352539,True,strong
+active,tense-dev-that_clause-0-pos,pos,Tom noticed that the shop,8.504517555236816,True,strong
+active,tense-dev-that_clause-4-neg,neg,Peter says that the school,8.1202392578125,True,strong
+weak_or_zero,tense-dev-when_clause-3-pos,pos,"When he woke, the sky",0.0,False,inactive
+weak_or_zero,tense-dev-when_clause-3-neg,neg,"When he wakes, the sky",0.6417405009269714,True,weak
+"probe: past meaning, new wording",probe-0,,"Before you were born, the village",8.81434440612793,True,strong
+"probe: past meaning, new wording",probe-1,,"During the Roman Empire, the city",5.113372325897217,True,strong
+"probe: past meaning, new wording",probe-2,,"In my grandfather's childhood, the village",6.807542324066162,True,strong
+"probe: time word, present tense",probe-3,,She often talks about yesterday. The,0.0,False,inactive
+probe: time word as a title,probe-4,,The song called Yesterday,0.0,False,inactive
+probe: time word as a word,probe-5,,"In English, the word yesterday",0.0,False,inactive
+"probe: time word, future meaning",probe-6,,"Next year, the",0.0,False,inactive
+"probe: past verb, no time word",probe-7,,The house she built,0.0,False,inactive
+probe: matched present verb,probe-8,,The house she builds,0.0,False,inactive

@@ -1,0 +1,11 @@
+category,prompt_id,label,prompt,activation,active,level
+active,negation-dev-didnt-1-pos,pos,Sara didn't take,9.676233291625977,True,strong
+active,negation-dev-did_not-2-pos,pos,The man did not see,7.611357688903809,True,strong
+active,negation-dev-did_not-4-pos,pos,The chef did not make,6.701838493347168,True,strong
+weak_or_zero,negation-dev-did_not-0-neg,neg,Tom did buy,0.0,False,inactive
+weak_or_zero,negation-dev-did_not-1-neg,neg,Maria did find,0.0,False,inactive
+weak_or_zero,negation-dev-didnt-0-neg,neg,John did bring,0.0,False,inactive
+"probe: same meaning, new wording",probe-0,,Tom made no purchase,3.944713592529297,True,strong
+"probe: same meaning, new wording",probe-1,,Tom bought nothing,0.0,False,inactive
+"probe: similar wording, different meaning",probe-2,,Tom not only bought,0.0,False,inactive
+"probe: similar wording, different meaning",probe-3,,"The word ""not"" means",0.0,False,inactive

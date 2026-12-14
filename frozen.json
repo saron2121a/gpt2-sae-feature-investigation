@@ -1,0 +1,1252 @@
+{
+ "code_sha256": {
+  "analyze.py": "8a990f321dfb4ff7bbe1de06431a4a525bacca1adff79b22b0a5edb12aacff34",
+  "common.py": "25118c8d92c3e91353de9bbd887fa61c3cffbc0324d164e37cd84bbd0fff9467",
+  "explore.py": "f41d8fd71b05aa2d513af0fc78936c1a0419e2cce22b51a4883735ce0713c54f",
+  "freeze.py": "143bb56e751b72db420bc72b19999f77329c70de08eb365ce83869f3fd7e9068",
+  "prompts.py": "81ca13d7805090dfbabc8a3bc496df838224df680e010e5f23ef5d469c2e1506",
+  "run.py": "b87d0f00a55a8e0a3d0d7cfb77f8800cb0fdd96a15b704225f7a9f61f9e39e87"
+ },
+ "config": {
+  "bootstrap_seed": 0,
+  "features": {
+   "negation": {
+    "contrast": " some",
+    "latent": 20471,
+    "strength": null,
+    "target": " any"
+   },
+   "tense": {
+    "contrast": " is",
+    "latent": 9873,
+    "strength": null,
+    "target": " was"
+   }
+  },
+  "model": "gpt2",
+  "noop_tolerance": 0.0001,
+  "position_rule": "final prompt token",
+  "random_seeds": [
+   0,
+   1,
+   2
+  ],
+  "sae_id": "blocks.8.hook_resid_pre",
+  "sae_release": "gpt2-small-res-jb"
+ },
+ "device": "cpu",
+ "features": {
+  "negation": {
+   "contrast": " some",
+   "contrast_id": 617,
+   "dev": {
+    "associated_class": "pos",
+    "latent": 20471,
+    "max_dev_activation": 9.676233291625977,
+    "mean_neg": 0.3658,
+    "mean_pos": 6.0872,
+    "n_active_associated": 10,
+    "pairs_higher": 10,
+    "passes_dev_check": true,
+    "strength_rule_value": 6.0872
+   },
+   "latent": 20471,
+   "name": "negation",
+   "strength": 6.0872,
+   "target": " any",
+   "target_id": 597,
+   "weak_cutoff": 0.9676233291625977
+  },
+  "tense": {
+   "contrast": " is",
+   "contrast_id": 318,
+   "dev": {
+    "associated_class": "pos",
+    "latent": 9873,
+    "max_dev_activation": 7.711767673492432,
+    "mean_neg": 2.4076,
+    "mean_pos": 3.088,
+    "n_active_associated": 8,
+    "pairs_higher": 8,
+    "passes_dev_check": true,
+    "strength_rule_value": 3.8601
+   },
+   "latent": 9873,
+   "name": "tense",
+   "strength": 3.8601,
+   "target": " was",
+   "target_id": 373,
+   "weak_cutoff": 0.7711767673492432
+  }
+ },
+ "positions": {
+  "negation-dev-did_not-0-neg": 3,
+  "negation-dev-did_not-0-pos": 4,
+  "negation-dev-did_not-1-neg": 3,
+  "negation-dev-did_not-1-pos": 4,
+  "negation-dev-did_not-2-neg": 4,
+  "negation-dev-did_not-2-pos": 5,
+  "negation-dev-did_not-3-neg": 4,
+  "negation-dev-did_not-3-pos": 5,
+  "negation-dev-did_not-4-neg": 4,
+  "negation-dev-did_not-4-pos": 5,
+  "negation-dev-didnt-0-neg": 3,
+  "negation-dev-didnt-0-pos": 4,
+  "negation-dev-didnt-1-neg": 4,
+  "negation-dev-didnt-1-pos": 5,
+  "negation-dev-didnt-2-neg": 4,
+  "negation-dev-didnt-2-pos": 5,
+  "negation-dev-didnt-3-neg": 4,
+  "negation-dev-didnt-3-pos": 5,
+  "negation-dev-didnt-4-neg": 4,
+  "negation-dev-didnt-4-pos": 5,
+  "negation-test-never-0-neg": 4,
+  "negation-test-never-0-pos": 4,
+  "negation-test-never-1-neg": 4,
+  "negation-test-never-1-pos": 4,
+  "negation-test-never-2-neg": 4,
+  "negation-test-never-2-pos": 4,
+  "negation-test-never-3-neg": 4,
+  "negation-test-never-3-pos": 4,
+  "negation-test-never-4-neg": 3,
+  "negation-test-never-4-pos": 3,
+  "negation-test-not_contraction-0-neg": 3,
+  "negation-test-not_contraction-0-pos": 4,
+  "negation-test-not_contraction-1-neg": 4,
+  "negation-test-not_contraction-1-pos": 5,
+  "negation-test-not_contraction-2-neg": 3,
+  "negation-test-not_contraction-2-pos": 4,
+  "negation-test-not_contraction-3-neg": 4,
+  "negation-test-not_contraction-3-pos": 5,
+  "negation-test-not_contraction-4-neg": 4,
+  "negation-test-not_contraction-4-pos": 5,
+  "tense-dev-that_clause-0-neg": 5,
+  "tense-dev-that_clause-0-pos": 5,
+  "tense-dev-that_clause-1-neg": 5,
+  "tense-dev-that_clause-1-pos": 5,
+  "tense-dev-that_clause-2-neg": 5,
+  "tense-dev-that_clause-2-pos": 5,
+  "tense-dev-that_clause-3-neg": 6,
+  "tense-dev-that_clause-3-pos": 6,
+  "tense-dev-that_clause-4-neg": 5,
+  "tense-dev-that_clause-4-pos": 5,
+  "tense-dev-when_clause-0-neg": 6,
+  "tense-dev-when_clause-0-pos": 6,
+  "tense-dev-when_clause-1-neg": 6,
+  "tense-dev-when_clause-1-pos": 6,
+  "tense-dev-when_clause-2-neg": 6,
+  "tense-dev-when_clause-2-pos": 6,
+  "tense-dev-when_clause-3-neg": 6,
+  "tense-dev-when_clause-3-pos": 6,
+  "tense-dev-when_clause-4-neg": 6,
+  "tense-dev-when_clause-4-pos": 6,
+  "tense-temporal-time_expression-0-neg": 5,
+  "tense-temporal-time_expression-0-pos": 5,
+  "tense-temporal-time_expression-1-neg": 5,
+  "tense-temporal-time_expression-1-pos": 5,
+  "tense-temporal-time_expression-2-neg": 5,
+  "tense-temporal-time_expression-2-pos": 5,
+  "tense-temporal-time_expression-3-neg": 5,
+  "tense-temporal-time_expression-3-pos": 5,
+  "tense-temporal-time_expression-4-neg": 4,
+  "tense-temporal-time_expression-4-pos": 4,
+  "tense-temporal-time_expression-5-neg": 6,
+  "tense-temporal-time_expression-5-pos": 6,
+  "tense-temporal-time_expression-6-neg": 6,
+  "tense-temporal-time_expression-6-pos": 6,
+  "tense-temporal-time_expression-7-neg": 7,
+  "tense-temporal-time_expression-7-pos": 6,
+  "tense-temporal-time_expression-8-neg": 6,
+  "tense-temporal-time_expression-8-pos": 6,
+  "tense-temporal-time_expression-9-neg": 8,
+  "tense-temporal-time_expression-9-pos": 6,
+  "tense-test-and_clause-0-neg": 6,
+  "tense-test-and_clause-0-pos": 6,
+  "tense-test-and_clause-1-neg": 6,
+  "tense-test-and_clause-1-pos": 6,
+  "tense-test-and_clause-2-neg": 7,
+  "tense-test-and_clause-2-pos": 7,
+  "tense-test-and_clause-3-neg": 7,
+  "tense-test-and_clause-3-pos": 7,
+  "tense-test-and_clause-4-neg": 7,
+  "tense-test-and_clause-4-pos": 7,
+  "tense-test-that_clause-0-neg": 5,
+  "tense-test-that_clause-0-pos": 5,
+  "tense-test-that_clause-1-neg": 5,
+  "tense-test-that_clause-1-pos": 5,
+  "tense-test-that_clause-2-neg": 6,
+  "tense-test-that_clause-2-pos": 6,
+  "tense-test-that_clause-3-neg": 5,
+  "tense-test-that_clause-3-pos": 5,
+  "tense-test-that_clause-4-neg": 6,
+  "tense-test-that_clause-4-pos": 6,
+  "unrelated-0": 5,
+  "unrelated-1": 6,
+  "unrelated-2": 7,
+  "unrelated-3": 7,
+  "unrelated-4": 4,
+  "unrelated-5": 5,
+  "unrelated-6": 7,
+  "unrelated-7": 5,
+  "unrelated-8": 6,
+  "unrelated-9": 7
+ },
+ "probes": {
+  "negation": [
+   [
+    "same meaning, new wording",
+    "Tom made no purchase"
+   ],
+   [
+    "same meaning, new wording",
+    "Tom bought nothing"
+   ],
+   [
+    "similar wording, different meaning",
+    "Tom not only bought"
+   ],
+   [
+    "similar wording, different meaning",
+    "The word \"not\" means"
+   ]
+  ],
+  "tense": [
+   [
+    "past meaning, new wording",
+    "Before you were born, the village"
+   ],
+   [
+    "past meaning, new wording",
+    "During the Roman Empire, the city"
+   ],
+   [
+    "past meaning, new wording",
+    "In my grandfather's childhood, the village"
+   ],
+   [
+    "time word, present tense",
+    "She often talks about yesterday. The"
+   ],
+   [
+    "time word as a title",
+    "The song called Yesterday"
+   ],
+   [
+    "time word as a word",
+    "In English, the word yesterday"
+   ],
+   [
+    "time word, future meaning",
+    "Next year, the"
+   ],
+   [
+    "past verb, no time word",
+    "The house she built"
+   ],
+   [
+    "matched present verb",
+    "The house she builds"
+   ]
+  ]
+ },
+ "prompts": [
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-0-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-did_not-0",
+   "prompt": "Tom did not buy",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-0-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-did_not-0",
+   "prompt": "Tom did buy",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-1-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-did_not-1",
+   "prompt": "Maria did not find",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-1-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-did_not-1",
+   "prompt": "Maria did find",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-2-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-did_not-2",
+   "prompt": "The man did not see",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-2-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-did_not-2",
+   "prompt": "The man did see",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-3-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-did_not-3",
+   "prompt": "My sister did not eat",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-3-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-did_not-3",
+   "prompt": "My sister did eat",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-4-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-did_not-4",
+   "prompt": "The chef did not make",
+   "split": "dev"
+  },
+  {
+   "family": "did_not",
+   "feature": "negation",
+   "id": "negation-dev-did_not-4-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-did_not-4",
+   "prompt": "The chef did make",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-0-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-didnt-0",
+   "prompt": "John didn't bring",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-0-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-didnt-0",
+   "prompt": "John did bring",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-1-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-didnt-1",
+   "prompt": "Sara didn't take",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-1-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-didnt-1",
+   "prompt": "Sara did take",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-2-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-didnt-2",
+   "prompt": "The boy didn't want",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-2-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-didnt-2",
+   "prompt": "The boy did want",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-3-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-didnt-3",
+   "prompt": "Our teacher didn't send",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-3-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-didnt-3",
+   "prompt": "Our teacher did send",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-4-pos",
+   "label": "pos",
+   "pair_id": "negation-dev-didnt-4",
+   "prompt": "The farmer didn't sell",
+   "split": "dev"
+  },
+  {
+   "family": "didnt",
+   "feature": "negation",
+   "id": "negation-dev-didnt-4-neg",
+   "label": "neg",
+   "pair_id": "negation-dev-didnt-4",
+   "prompt": "The farmer did sell",
+   "split": "dev"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-0-pos",
+   "label": "pos",
+   "pair_id": "negation-test-not_contraction-0",
+   "prompt": "Peter did not read",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-0-neg",
+   "label": "neg",
+   "pair_id": "negation-test-not_contraction-0",
+   "prompt": "Peter did read",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-1-pos",
+   "label": "pos",
+   "pair_id": "negation-test-not_contraction-1",
+   "prompt": "The nurse did not receive",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-1-neg",
+   "label": "neg",
+   "pair_id": "negation-test-not_contraction-1",
+   "prompt": "The nurse did receive",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-2-pos",
+   "label": "pos",
+   "pair_id": "negation-test-not_contraction-2",
+   "prompt": "Anna didn't hear",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-2-neg",
+   "label": "neg",
+   "pair_id": "negation-test-not_contraction-2",
+   "prompt": "Anna did hear",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-3-pos",
+   "label": "pos",
+   "pair_id": "negation-test-not_contraction-3",
+   "prompt": "The driver didn't need",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-3-neg",
+   "label": "neg",
+   "pair_id": "negation-test-not_contraction-3",
+   "prompt": "The driver did need",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-4-pos",
+   "label": "pos",
+   "pair_id": "negation-test-not_contraction-4",
+   "prompt": "His uncle didn't borrow",
+   "split": "test"
+  },
+  {
+   "family": "not_contraction",
+   "feature": "negation",
+   "id": "negation-test-not_contraction-4-neg",
+   "label": "neg",
+   "pair_id": "negation-test-not_contraction-4",
+   "prompt": "His uncle did borrow",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-0-pos",
+   "label": "pos",
+   "pair_id": "negation-test-never-0",
+   "prompt": "Lucy never wrote",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-0-neg",
+   "label": "neg",
+   "pair_id": "negation-test-never-0",
+   "prompt": "Lucy sometimes wrote",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-1-pos",
+   "label": "pos",
+   "pair_id": "negation-test-never-1",
+   "prompt": "The artist never painted",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-1-neg",
+   "label": "neg",
+   "pair_id": "negation-test-never-1",
+   "prompt": "The artist sometimes painted",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-2-pos",
+   "label": "pos",
+   "pair_id": "negation-test-never-2",
+   "prompt": "My neighbor never grew",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-2-neg",
+   "label": "neg",
+   "pair_id": "negation-test-never-2",
+   "prompt": "My neighbor sometimes grew",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-3-pos",
+   "label": "pos",
+   "pair_id": "negation-test-never-3",
+   "prompt": "The guard never noticed",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-3-neg",
+   "label": "neg",
+   "pair_id": "negation-test-never-3",
+   "prompt": "The guard sometimes noticed",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-4-pos",
+   "label": "pos",
+   "pair_id": "negation-test-never-4",
+   "prompt": "David never ordered",
+   "split": "test"
+  },
+  {
+   "family": "never",
+   "feature": "negation",
+   "id": "negation-test-never-4-neg",
+   "label": "neg",
+   "pair_id": "negation-test-never-4",
+   "prompt": "David sometimes ordered",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-0-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-that_clause-0",
+   "prompt": "Tom noticed that the shop",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-0-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-that_clause-0",
+   "prompt": "Tom notices that the shop",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-1-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-that_clause-1",
+   "prompt": "Maria saw that the road",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-1-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-that_clause-1",
+   "prompt": "Maria sees that the road",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-2-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-that_clause-2",
+   "prompt": "John knew that the office",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-2-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-that_clause-2",
+   "prompt": "John knows that the office",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-3-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-that_clause-3",
+   "prompt": "Sara felt that the room",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-3-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-that_clause-3",
+   "prompt": "Sara feels that the room",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-4-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-that_clause-4",
+   "prompt": "Peter said that the school",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-dev-that_clause-4-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-that_clause-4",
+   "prompt": "Peter says that the school",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-0-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-when_clause-0",
+   "prompt": "When he arrived, the house",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-0-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-when_clause-0",
+   "prompt": "When he arrives, the house",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-1-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-when_clause-1",
+   "prompt": "When she left, the garden",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-1-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-when_clause-1",
+   "prompt": "When she leaves, the garden",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-2-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-when_clause-2",
+   "prompt": "When they spoke, the crowd",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-2-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-when_clause-2",
+   "prompt": "When they speak, the crowd",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-3-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-when_clause-3",
+   "prompt": "When he woke, the sky",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-3-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-when_clause-3",
+   "prompt": "When he wakes, the sky",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-4-pos",
+   "label": "pos",
+   "pair_id": "tense-dev-when_clause-4",
+   "prompt": "When she returned, the town",
+   "split": "dev"
+  },
+  {
+   "family": "when_clause",
+   "feature": "tense",
+   "id": "tense-dev-when_clause-4-neg",
+   "label": "neg",
+   "pair_id": "tense-dev-when_clause-4",
+   "prompt": "When she returns, the town",
+   "split": "dev"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-0-pos",
+   "label": "pos",
+   "pair_id": "tense-test-that_clause-0",
+   "prompt": "Anna realized that the museum",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-0-neg",
+   "label": "neg",
+   "pair_id": "tense-test-that_clause-0",
+   "prompt": "Anna realizes that the museum",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-1-pos",
+   "label": "pos",
+   "pair_id": "tense-test-that_clause-1",
+   "prompt": "David heard that the music",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-1-neg",
+   "label": "neg",
+   "pair_id": "tense-test-that_clause-1",
+   "prompt": "David hears that the music",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-2-pos",
+   "label": "pos",
+   "pair_id": "tense-test-that_clause-2",
+   "prompt": "Lucy found that the water",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-2-neg",
+   "label": "neg",
+   "pair_id": "tense-test-that_clause-2",
+   "prompt": "Lucy finds that the water",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-3-pos",
+   "label": "pos",
+   "pair_id": "tense-test-that_clause-3",
+   "prompt": "Mark thought that the hotel",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-3-neg",
+   "label": "neg",
+   "pair_id": "tense-test-that_clause-3",
+   "prompt": "Mark thinks that the hotel",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-4-pos",
+   "label": "pos",
+   "pair_id": "tense-test-that_clause-4",
+   "prompt": "Emma discovered that the bridge",
+   "split": "test"
+  },
+  {
+   "family": "that_clause",
+   "feature": "tense",
+   "id": "tense-test-that_clause-4-neg",
+   "label": "neg",
+   "pair_id": "tense-test-that_clause-4",
+   "prompt": "Emma discovers that the bridge",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-0-pos",
+   "label": "pos",
+   "pair_id": "tense-test-and_clause-0",
+   "prompt": "He smiled, and the hall",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-0-neg",
+   "label": "neg",
+   "pair_id": "tense-test-and_clause-0",
+   "prompt": "He smiles, and the hall",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-1-pos",
+   "label": "pos",
+   "pair_id": "tense-test-and_clause-1",
+   "prompt": "She waited, and the market",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-1-neg",
+   "label": "neg",
+   "pair_id": "tense-test-and_clause-1",
+   "prompt": "She waits, and the market",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-2-pos",
+   "label": "pos",
+   "pair_id": "tense-test-and_clause-2",
+   "prompt": "The guide pointed, and the castle",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-2-neg",
+   "label": "neg",
+   "pair_id": "tense-test-and_clause-2",
+   "prompt": "The guide points, and the castle",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-3-pos",
+   "label": "pos",
+   "pair_id": "tense-test-and_clause-3",
+   "prompt": "The girl looked, and the beach",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-3-neg",
+   "label": "neg",
+   "pair_id": "tense-test-and_clause-3",
+   "prompt": "The girl looks, and the beach",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-4-pos",
+   "label": "pos",
+   "pair_id": "tense-test-and_clause-4",
+   "prompt": "The man shouted, and the station",
+   "split": "test"
+  },
+  {
+   "family": "and_clause",
+   "feature": "tense",
+   "id": "tense-test-and_clause-4-neg",
+   "label": "neg",
+   "pair_id": "tense-test-and_clause-4",
+   "prompt": "The man shouts, and the station",
+   "split": "test"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-0-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-0",
+   "prompt": "Last month, the museum",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-0-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-0",
+   "prompt": "This month, the museum",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-1-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-1",
+   "prompt": "Last summer, the beach",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-1-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-1",
+   "prompt": "This summer, the beach",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-2-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-2",
+   "prompt": "Last year, the festival",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-2-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-2",
+   "prompt": "This year, the festival",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-3-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-3",
+   "prompt": "In 1985, the factory",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-3-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-3",
+   "prompt": "Nowadays, the factory",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-4-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-4",
+   "prompt": "Previously, the hotel",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-4-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-4",
+   "prompt": "Currently, the hotel",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-5-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-5",
+   "prompt": "A decade ago, the library",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-5-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-5",
+   "prompt": "At this moment, the library",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-6-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-6",
+   "prompt": "Two years ago, the airport",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-6-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-6",
+   "prompt": "As we speak, the airport",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-7-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-7",
+   "prompt": "Five days ago, the market",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-7-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-7",
+   "prompt": "For the time being, the market",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-8-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-8",
+   "prompt": "Three hours ago, the station",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-8-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-8",
+   "prompt": "At this hour, the station",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-9-pos",
+   "label": "pos",
+   "pair_id": "tense-temporal-time_expression-9",
+   "prompt": "A century ago, the castle",
+   "split": "temporal"
+  },
+  {
+   "family": "time_expression",
+   "feature": "tense",
+   "id": "tense-temporal-time_expression-9-neg",
+   "label": "neg",
+   "pair_id": "tense-temporal-time_expression-9",
+   "prompt": "In this day and age, the castle",
+   "split": "temporal"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-0",
+   "label": "unrelated",
+   "pair_id": "unrelated-0",
+   "prompt": "The capital of France is",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-1",
+   "label": "unrelated",
+   "pair_id": "unrelated-1",
+   "prompt": "Water is made of hydrogen and",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-2",
+   "label": "unrelated",
+   "pair_id": "unrelated-2",
+   "prompt": "She opened the box and found a",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-3",
+   "label": "unrelated",
+   "pair_id": "unrelated-3",
+   "prompt": "The recipe calls for two cups of",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-4",
+   "label": "unrelated",
+   "pair_id": "unrelated-4",
+   "prompt": "Our favorite color is",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-5",
+   "label": "unrelated",
+   "pair_id": "unrelated-5",
+   "prompt": "The cat sat on the",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-6",
+   "label": "unrelated",
+   "pair_id": "unrelated-6",
+   "prompt": "To start the car, turn the",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-7",
+   "label": "unrelated",
+   "pair_id": "unrelated-7",
+   "prompt": "The opposite of hot is",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-8",
+   "label": "unrelated",
+   "pair_id": "unrelated-8",
+   "prompt": "He plays the guitar in a",
+   "split": "unrelated"
+  },
+  {
+   "family": "unrelated",
+   "feature": "shared",
+   "id": "unrelated-9",
+   "label": "unrelated",
+   "pair_id": "unrelated-9",
+   "prompt": "The meeting will be held in the",
+   "split": "unrelated"
+  }
+ ],
+ "versions": {
+  "numpy": "2.2.6",
+  "pandas": "2.3.3",
+  "sae-lens": "6.57.1",
+  "torch": "2.14.1+cpu",
+  "transformer-lens": "3.9.0",
+  "transformers": "5.20.2"
+ }
+}
