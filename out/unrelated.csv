@@ -1,0 +1,11 @@
+feature,cond,kl,top1_changed
+negation,ablate,0.0,0.0
+negation,random_steer_2s,0.009234661220883284,0.06666666666666667
+negation,random_steer_s,0.0023045552079565238,0.0
+negation,steer_2s,0.00816675429232413,0.2
+negation,steer_s,0.00191528681898483,0.0
+tense,ablate,0.0,0.0
+tense,random_steer_2s,0.00370745772185421,0.0
+tense,random_steer_s,0.0009271922366072234,0.0
+tense,steer_2s,0.010834058141335801,0.2
+tense,steer_s,0.00267980446224095,0.0

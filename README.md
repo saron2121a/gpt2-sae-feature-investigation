@@ -1,60 +1,124 @@
 # SAE Feature Investigation
-Two features (negation; past vs present) in GPT-2 Small, SAE `gpt2-small-res-jb`, `blocks.8.hook_resid_pre`.
-Runs on CPU only. No training.
 
-## Setup (Linux / WSL2, Python 3.10+)
-    python3 -m venv .venv && source .venv/bin/activate
+An investigation of two pretrained sparse autoencoder (SAE) features in
+GPT-2 Small: negation and past-versus-present language.
+
+- Model: GPT-2 Small (`gpt2`)
+- SAE release: `gpt2-small-res-jb`
+- SAE hook: `blocks.8.hook_resid_pre`
+- Device: CPU
+- SAE training: none
+
+## Setup
+
+Use Linux or WSL2 with Python 3.10.
+
+Create and activate a virtual environment:
+
+    python3 -m venv .venv
+    source .venv/bin/activate
+
+Install the exact environment used for the experiment:
+
+    pip install -r requirements.lock
+
+Alternatively, install the general dependency requirements:
+
     pip install torch --index-url https://download.pytorch.org/whl/cpu
     pip install -r requirements.txt
-    python -m pytest -rs tests      # required in WSL: everything passes, NOTHING skipped
-    python make_lock.py             # records exact versions in requirements.lock
 
-Two kinds of test:
-- Offline (`python -m pytest tests/test_project.py`): tiny random models, no download.
-- Tokenizer (`tests/test_gpt2_tokenizer.py`): skips without network. A skip is not a pass.
-Neither checks the real model or SAE; `python run.py --dev` is the first real integration run.
+Run the tests:
 
-## Workflow (order matters)
-1. Discover: `python explore.py negation` and `python explore.py tense` (writes `candidates/`; only choose rows marked `PASS`)
-2. Inspect: `python explore.py negation --latent ID` (writes `examples_*.csv`) and read its Neuronpedia page
-3. Put both IDs in `config.json`. Write your reasons in `experiment_protocol.md`
-4. Try on dev data: `python run.py --dev`. If needed, set `strength` and repeat
-5. Freeze: `python freeze.py`. Read `frozen.json`, then `git add -A && git commit -m "freeze"`
-6. Final run, once: `python run.py`
+    python -m pytest -rs tests
 
-`frozen.json` holds IDs, prompts, positions, token IDs, strengths, seeds, versions and code hashes.
-The final run stops if any of them changed, and never overwrites `results.csv`.
-If you find a real bug after the final run, keep the old files, fix it, and report what happened.
+The project includes offline tests using small test models and a GPT-2
+tokenizer test. The tokenizer test may be skipped when the required
+model files cannot be accessed. A skipped test is not a pass.
 
-## Reproduce (one command, after installing requirements.lock)
+The final experiment was run with the real GPT-2 model and pretrained
+SAE on CPU.
+
+## Experiment workflow
+
+The experiment has two feature investigations:
+
+1. Negation: latent 20471.
+2. Past versus present: latent 9873.
+
+The candidate exploration and development procedures are documented
+in `experiment_protocol.md`.
+
+The final feature IDs, prompts, positions, token IDs, strengths,
+random seeds, package versions, and code hashes are recorded in
+`frozen.json`.
+
+The held-out experiment was run with:
+
+    python run.py
+
+The final run writes `results.csv`, `runlog.json`, and analysis files
+under `out/`. It does not overwrite an existing final results file.
+
+## Reproduction
+
+After installing the locked environment and ensuring the required
+model and SAE weights are available:
+
     python run.py --reproduce
-Writes to `reproduced/` and prints the largest difference from the submitted `results.csv`.
 
-## Data guide
-`results.csv`: one row per feature, prompt and condition.
+The reproduction run writes its outputs to `reproduced/` and compares
+them with the submitted `results.csv`.
 
-| column | meaning |
+## Data and outputs
+
+`results.csv` contains one row per prompt and experimental condition.
+
+Important columns:
+
+| Column | Meaning |
 |---|---|
-| `split` | `dev` (selection only), `test` (held out), `temporal` (tense comparison), `unrelated` (side effects) |
-| `activation`, `active` | latent value at the final prompt token before any edit; active means > 0 |
-| `activation_level` | inactive (0), weak (at most 10% of the latent's largest dev value), strong |
-| `strength`, `perturbation_norm` | decoder coefficient and size of the edit |
-| `score` | logit(target) - logit(contrast) |
-| `kl`, `top1_changed` | change from baseline |
-| `recon_error_*` | original activation minus SAE reconstruction |
+| `split` | Development, held-out test, temporal comparison, or unrelated prompts |
+| `activation` | Latent activation at the final prompt token before intervention |
+| `active` | Whether the latent activation is greater than zero |
+| `activation_level` | Inactive, weak, or strong |
+| `strength` | Intervention coefficient |
+| `perturbation_norm` | Size of the applied intervention |
+| `score` | Target-token logit minus contrast-token logit |
+| `kl` | KL divergence from the baseline next-token distribution |
+| `top1_changed` | Whether the most likely next token changed |
+| `recon_error_*` | SAE reconstruction-error measurements |
 
-`out/` holds held-out tables and plots; `out/temporal/` the time-expression comparison.
-`activity_effects.csv` splits effects into naturally active and inactive prompts. Inactive ablation is zero
-by construction (nothing is removed). Groups with few prompts give unreliable intervals. `results_dev.csv` is scratch output.
+`out/` contains held-out summary tables, activation analysis,
+intervention analysis, reconstruction measurements, unrelated-prompt
+side-effect analysis, and plots.
 
-## Default strength
-s = mean activation over active dev prompts of the class the latent is associated with.
+`out/temporal/` contains the additional time-expression comparison
+for the tense feature.
 
-## What the scores measure
-" any" vs " some" is one polarity-sensitive continuation preference, not all of negation.
-" was" vs " is" is a past vs present continuation preference, not tense in every context.
+The random-direction controls use three seeds. Some random ablation
+controls are absent when the original latent activation is zero,
+because there is no nonzero ablation vector to match.
+
+## Interpretation
+
+The negation score compares `" any"` with `" some"`. The tense score
+compares `" was"` with `" is"`. These are specific next-token
+preferences, not comprehensive measures of negation or tense.
+
+An activation difference indicates association. An intervention
+effect larger than its matched random controls provides evidence that
+the selected direction can influence the measured preference. Neither
+result alone establishes a general semantic representation.
+
+The experiment uses 10 held-out pairs per feature, so conclusions
+should be interpreted cautiously.
 
 ## Acknowledgements
-- Claude (Anthropic): wrote the initial code, prompts, tests and protocol draft.
-- FILL IN: who or what reviewed the code (for example ChatGPT or a person) and what it suggested.
-- Libraries: PyTorch, TransformerLens, SAELens. SAE: Joseph Bloom, gpt2-small-res-jb. Dashboards: Neuronpedia.
+
+- Claude (Anthropic) assisted with the initial code, prompts, tests,
+  and protocol draft.
+- ChatGPT assisted with code review, debugging, experiment-output
+  interpretation, and documentation revisions.
+- Libraries: PyTorch, TransformerLens, SAELens, Transformers,
+  pandas, matplotlib, and pytest.
+- Pretrained SAE: `gpt2-small-res-jb`.

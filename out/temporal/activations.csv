@@ -1,0 +1,3 @@
+feature,family,label,n,n_active,mean,max
+tense,time_expression,neg,10,8,1.8431556880474091,6.1990227699279785
+tense,time_expression,pos,10,7,2.208863949775696,8.218554496765137

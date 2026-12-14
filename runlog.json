@@ -1,0 +1,15 @@
+{
+  "device": "cpu",
+  "cpu_threads": 2,
+  "peak_memory_mb": 2461.9,
+  "runtime_s": 757.7,
+  "python": "3.10.12",
+  "versions": {
+    "torch": "2.14.1+cpu",
+    "transformer-lens": "3.9.0",
+    "sae-lens": "6.57.1",
+    "transformers": "5.20.2",
+    "numpy": "2.2.6",
+    "pandas": "2.3.3"
+  }
+}
