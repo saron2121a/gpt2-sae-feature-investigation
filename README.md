@@ -5,6 +5,7 @@ A controlled investigation of two pretrained sparse autoencoder (SAE) features i
 ## Final Report
 
 **[Read the SAE Feature Investigation Report (PDF)](SAE_Report.pdf)**
+[Download the SAE Feature Investigation Report (PDF)](https://raw.githubusercontent.com/saron2121a/gpt2-sae-feature-investigation/main/SAE_Report.pdf)
 
 The report presents the competing hypotheses, experimental method, held-out results, activation and intervention plots, counterexamples, conclusions, and limitations.
 
